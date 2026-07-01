@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0056/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR6r0056_T_000-0934a19, ed: T, 'n': 0934a19}
+  - {type: line-break, offset: 0, content: '', id: KR6r0056_T_000-0934a20, ed: T, 'n': 0934a20}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6r0056_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6r0056_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6r0056_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '2', id: KR6r0056_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '0', id: KR6r0056_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '6', id: KR6r0056_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '3', id: KR6r0056_T_000-bkkpn7}
+  - {type: line-break, offset: 0, content: '', id: KR6r0056_T_000-0934a21, ed: T, 'n': 0934a21}
+  body: []
+  back: []
+hash: sha256:f611884950da52d6d510c7af91ae428ea33069de989ea5b1cde0d82cc9f926ea

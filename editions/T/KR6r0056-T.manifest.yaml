@@ -1,0 +1,774 @@
+canonical_identifier: bkk:krp/KR6r0056/T/v1
+canonical_location: https://kanripo.org/bkk/KR6r0056/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 比丘尼傳
+  identifiers:
+    krp: KR6r0056
+    cbeta: T50n2063
+    cbeta_old_id: T50n2063
+    authorityid: CA0000300
+    json_key: T2063
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T50/T50n2063.xml
+    old_id: T50n2063
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0056_000-T.yaml, hash: 'sha256:50f23d07b9f556d268a3204f6d1dc3cede7eb29bd74d1c251b64214783627c30'}
+  - {seq: 1, filename: KR6r0056_001-T.yaml, hash: 'sha256:fed81e8c96abd415d98edec3ead3a15d50a257e9b204bce98683e4f22b9375ed'}
+  - {seq: 2, filename: KR6r0056_002-T.yaml, hash: 'sha256:c34453a4c89a5e63b8d69669d8a674b24184bcae5e54a6fa2cc6d07232bf107a'}
+  - {seq: 3, filename: KR6r0056_003-T.yaml, hash: 'sha256:f7274cf196a98688210f4cee8efbdda96756f58a58c884c1d0bd02bdd70ceeaa'}
+  - {seq: 4, filename: KR6r0056_004-T.yaml, hash: 'sha256:6bc0c04ddc8d6e82a1b7cf5e460f8c8b5587675a024153ac7da126dbe023413e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0056_000-T.markers.yaml, hash: 'sha256:7c626e80d83b501500839a8799ac070124c2d97d6c5c6205e3ad95dd287a5c76'}
+  - {seq: 1, role: markers, filename: assets/KR6r0056_001-T.markers.yaml, hash: 'sha256:c065909245d9f68dbb20fd55507ae25e02854c98f25d20105422565f4470a619'}
+  - {seq: 2, role: markers, filename: assets/KR6r0056_002-T.markers.yaml, hash: 'sha256:975de19faa5ad1ae38dd0751d4763308c06560bc1c69287b302a2b487d4e09a2'}
+  - {seq: 3, role: markers, filename: assets/KR6r0056_003-T.markers.yaml, hash: 'sha256:a8afdfb3c00bb5913c6eadf184f30705d2f1d1d5a77ae392f62ace38fd74a077'}
+  - {seq: 4, role: markers, filename: assets/KR6r0056_004-T.markers.yaml, hash: 'sha256:7da28db98a67d78cfb2e924e70bca597c83181fe484e73470773b8f4e058a633'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3956
+  label: 比丘尼傳卷第一并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 比丘尼傳序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-2
+    span:
+    - body
+    - 511
+    - 511
+  label: 晉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-3
+    span:
+    - body
+    - 511
+    - 511
+  label: 1 晉竹林寺淨撿尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-4
+    span:
+    - body
+    - 1045
+    - 1045
+  label: 2 偽趙建賢寺安令首尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-5
+    span:
+    - body
+    - 1371
+    - 1371
+  label: 3 司州西寺智賢尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-6
+    span:
+    - body
+    - 1636
+    - 1636
+  label: 4 弘農北岳妙相尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-7
+    span:
+    - body
+    - 1865
+    - 1865
+  label: 5 建福寺康明感尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-8
+    span:
+    - body
+    - 2197
+    - 2197
+  label: 6 北永安寺曇備尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-9
+    span:
+    - body
+    - 2391
+    - 2391
+  label: 7 建福寺慧湛尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-10
+    span:
+    - body
+    - 2513
+    - 2513
+  label: 8 延興寺僧基尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-11
+    span:
+    - body
+    - 2728
+    - 2728
+  label: 9 洛陽城東寺道馨尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-12
+    span:
+    - body
+    - 2934
+    - 2934
+  label: 10 新林寺道容尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-13
+    span:
+    - body
+    - 3199
+    - 3199
+  label: 11 司州令宗尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-14
+    span:
+    - body
+    - 3518
+    - 3518
+  label: 12 簡靜寺支妙音尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0056_T_001-mulu-15
+    span:
+    - body
+    - 3782
+    - 3782
+  label: 13 何后寺道儀尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 5819
+  label: 比丘尼傳卷第二宋
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 宋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-2
+    span:
+    - body
+    - 253
+    - 253
+  label: 1 景福寺慧果尼傳第
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-3
+    span:
+    - body
+    - 568
+    - 568
+  label: 2 建福寺法盛尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-4
+    span:
+    - body
+    - 809
+    - 809
+  label: 3 江陵牛牧寺慧玉尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-5
+    span:
+    - body
+    - 1011
+    - 1011
+  label: 4 建福寺道瓊尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-6
+    span:
+    - body
+    - 1212
+    - 1212
+  label: 5 江陵祇洹寺道壽尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-7
+    span:
+    - body
+    - 1333
+    - 1333
+  label: 6 吳太玄臺寺釋玄藻尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-8
+    span:
+    - body
+    - 1556
+    - 1556
+  label: 7 南安寺釋慧瓊尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-9
+    span:
+    - body
+    - 1814
+    - 1814
+  label: 8 南皮張國寺普照尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-10
+    span:
+    - body
+    - 2048
+    - 2048
+  label: 9 梁郡築戈村寺釋慧木尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-11
+    span:
+    - body
+    - 2261
+    - 2261
+  label: 10 吳縣南寺法勝尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-12
+    span:
+    - body
+    - 2529
+    - 2529
+  label: 11 永安寺僧端尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-13
+    span:
+    - body
+    - 2740
+    - 2740
+  label: 12 廣陵中寺光靜尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-14
+    span:
+    - body
+    - 2942
+    - 2942
+  label: 13 蜀郡善妙尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-15
+    span:
+    - body
+    - 3288
+    - 3288
+  label: 14 廣陵僧果尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-16
+    span:
+    - body
+    - 3646
+    - 3646
+  label: 15 山陽東鄉竹林寺靜稱尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-17
+    span:
+    - body
+    - 3886
+    - 3886
+  label: 16 吳太玄臺寺法相尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-18
+    span:
+    - body
+    - 4126
+    - 4126
+  label: 17 東青園寺業首尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-19
+    span:
+    - body
+    - 4401
+    - 4401
+  label: 18 景福寺法辯尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-20
+    span:
+    - body
+    - 4676
+    - 4676
+  label: 19 江陵三層寺道綜尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-21
+    span:
+    - body
+    - 4790
+    - 4790
+  label: 20 竹園寺慧濬尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-22
+    span:
+    - body
+    - 4971
+    - 4971
+  label: 21 普賢寺寶賢尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-23
+    span:
+    - body
+    - 5351
+    - 5351
+  label: 22 普賢寺法淨尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0056_T_002-mulu-24
+    span:
+    - body
+    - 5508
+    - 5508
+  label: 23 蜀郡永康寺慧耀尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 4077
+  label: 比丘尼傳卷第三齊
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 齊
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-2
+    span:
+    - body
+    - 141
+    - 141
+  label: 1 東官曾成法緣尼傳第
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-3
+    span:
+    - body
+    - 431
+    - 431
+  label: 2 南永安寺曇徹尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-4
+    span:
+    - body
+    - 560
+    - 560
+  label: 3 崇聖寺僧敬尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-5
+    span:
+    - body
+    - 896
+    - 896
+  label: 4 鹽官齊明寺僧猛尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-6
+    span:
+    - body
+    - 1232
+    - 1232
+  label: 5 華嚴寺妙智尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-7
+    span:
+    - body
+    - 1393
+    - 1393
+  label: 6 建福寺智勝尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-8
+    span:
+    - body
+    - 1941
+    - 1941
+  label: 7 禪基寺僧蓋尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-9
+    span:
+    - body
+    - 2172
+    - 2172
+  label: 8 東青園寺法全尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-10
+    span:
+    - body
+    - 2365
+    - 2365
+  label: 9 普賢寺淨暉尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-11
+    span:
+    - body
+    - 2492
+    - 2492
+  label: 10 法音寺曇簡尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-12
+    span:
+    - body
+    - 2706
+    - 2706
+  label: 11 法音寺淨珪尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-13
+    span:
+    - body
+    - 2875
+    - 2875
+  label: 12 集善寺慧緒尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-14
+    span:
+    - body
+    - 3464
+    - 3464
+  label: 13 錢塘齊明寺超明尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-15
+    span:
+    - body
+    - 3633
+    - 3633
+  label: 14 法音寺曇勇尼傳第
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0056_T_003-mulu-16
+    span:
+    - body
+    - 3733
+    - 3733
+  label: 15 剡齊興寺德樂尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 4470
+  label: 比丘尼傳卷第四梁
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 梁
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-2
+    span:
+    - body
+    - 133
+    - 133
+  label: 1 禪林寺淨秀尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-3
+    span:
+    - body
+    - 1128
+    - 1128
+  label: 2 禪林寺僧念尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-4
+    span:
+    - body
+    - 1278
+    - 1278
+  label: 3 成都長樂寺曇暉尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-5
+    span:
+    - body
+    - 2064
+    - 2064
+  label: 4 偽高昌都郎中寺馮尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-6
+    span:
+    - body
+    - 2368
+    - 2368
+  label: 5 梁閑居寺慧勝尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-7
+    span:
+    - body
+    - 2542
+    - 2542
+  label: 6 東青園寺淨賢尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-8
+    span:
+    - body
+    - 2711
+    - 2711
+  label: 7 竹園寺淨淵尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-9
+    span:
+    - body
+    - 2839
+    - 2839
+  label: 8 竹園寺淨行尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-10
+    span:
+    - body
+    - 3105
+    - 3105
+  label: 9 南晉陵寺釋令玉尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-11
+    span:
+    - body
+    - 3300
+    - 3300
+  label: 10 閑居寺僧述尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-12
+    span:
+    - body
+    - 3623
+    - 3623
+  label: 11 西青園寺妙禕尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-13
+    span:
+    - body
+    - 3723
+    - 3723
+  label: 12 樂安寺釋惠暉尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-14
+    span:
+    - body
+    - 3939
+    - 3939
+  label: 13 邸山寺釋道貴尼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0056_T_004-mulu-15
+    span:
+    - body
+    - 4153
+    - 4153
+  label: 14 山陰招明寺釋法宣尼傳
+  type: mulu
+  level: 1
+hash: sha256:41ab0fed4435152572f8c20610c99d7f4ec3e439348b89e67ab3e2336814e807

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0056/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 比丘尼傳
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T50/T50n2063.xml
+    old_id: T50n2063
+hash: sha256:50f23d07b9f556d268a3204f6d1dc3cede7eb29bd74d1c251b64214783627c30
